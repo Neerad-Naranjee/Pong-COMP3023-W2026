@@ -131,9 +131,10 @@ GameObject:
   - component: {fileID: 211396496}
   - component: {fileID: 211396498}
   - component: {fileID: 211396499}
+  - component: {fileID: 211396500}
   m_Layer: 0
   m_Name: PaddleRight
-  m_TagString: Untagged
+  m_TagString: Paddle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -273,6 +274,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &211396500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211396495}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ffd0a5742fdcf540a91735a10eee34a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AIPaddleController
+  speed: 10
+  ball: {fileID: 733904704}
+  yOffset: 0
+  deadZone: 0.1
 --- !u!1 &398112091
 GameObject:
   m_ObjectHideFlags: 0
@@ -665,7 +682,7 @@ GameObject:
   - component: {fileID: 701079359}
   m_Layer: 0
   m_Name: PaddleLeft
-  m_TagString: Untagged
+  m_TagString: Paddle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -975,6 +992,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallController
   initialSpeed: 5
+  curveStrength: 2.5
 --- !u!1 &974678552
 GameObject:
   m_ObjectHideFlags: 0
